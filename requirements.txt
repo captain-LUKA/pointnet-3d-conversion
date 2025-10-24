@@ -1,0 +1,13 @@
+torch>=1.13.0
+torchvision
+numpy
+pandas
+matplotlib
+seaborn
+tqdm
+plotly
+chart_studio
+scikit-learn
+h5py
+IPython
+plyfile

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
+.ipynb_checkpoints/
+modelnet40-normal_numpy/
+data/*.npy
+checkpoints/
+outputs/
